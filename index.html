@@ -759,6 +759,25 @@ ol.dir li::before{content:counter(step) '.';color:var(--accent-ink);
   color:#111;padding:6px 14px;cursor:pointer;text-align:left}
 .yb-links button:nth-child(odd){border-right:1px solid #D8CBB6}
 .yb-links .chev{color:#B96A0B;font-family:var(--sans);font-size:15px}
+/* Lili 2026-12-18: pages 3-4 fonts black (Lili: 'Just do black for this page'),
+   subtitles bold where needed for readability */
+.yb-page .pg-title h1,.bm-page .pg-title h1,
+.yb-page .pg-sec span,.bm-page .pg-sec span,
+.yb-page .yb-search input,.yb-page .yb-search button,
+.yb-page .yb-search svg,.yb-page .yb-row svg,
+.yb-page .yb-card .nm,.yb-page .yb-card .sub,
+.yb-page .yb-row,.yb-page .yb-row .chev,
+.bm-page .bm-row .nm,.bm-page .bm-row .ds,.bm-page .bm-row .chev,
+.bm-page .bm-note,.yb-page .fm-foot,.bm-page .fm-foot{color:#000}
+.yb-page .yb-search input::placeholder{color:#666;opacity:1}
+.yb-page .pg-title .leaf,.bm-page .pg-title .leaf{color:#000}
+.yb-page .pg-sec span,.bm-page .pg-sec span{font-weight:700}
+.yb-page .yb-card .nm{font-weight:700}
+.yb-page .yb-card .sub{font-weight:600}
+.yb-page .yb-row{font-weight:600}
+.yb-page .yb-search button{font-weight:700}
+.bm-page .bm-row .nm{font-weight:700}
+.bm-page .bm-row .ds{font-weight:600}
 /* PT labels run longer: compact Your Book so p.3 fits one page */
 .yb-card img{height:90px}
 .yb-card .nm{font-size:14.5px}
